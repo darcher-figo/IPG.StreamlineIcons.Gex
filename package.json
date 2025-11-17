@@ -7,7 +7,7 @@
 		"setupUI": "npm run cleanse && npm ci --ddp --engine-strict && npm outdated && npm update --latest"
 	},
 	"devDependencies": {
-		"rimraf": "^5.0.5",
+		"rimraf": "^6.1.0",
 		"svgo": "^3.2.x"
 	},
 	"bugs": {
